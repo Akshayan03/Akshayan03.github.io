@@ -17,3 +17,4 @@ Redirects only. Old `https://akshayan03.github.io/<project>/...` links forward t
 | `/Severance/` | https://severance-ak.netlify.app/ |
 | `/transparency-site/` | https://transparency-site.netlify.app/transparency-site/ |
 | `/Cortex/` | https://cortex-ak.netlify.app/ |
+| `/akflix/` | https://akshayan03.github.io/akflix-download/ |
